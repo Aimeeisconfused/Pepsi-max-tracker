@@ -4,11 +4,12 @@ A small, installable-style web app for tracking Pepsi drinks through the year.
 
 ## Features
 - Log Pepsi type, can/bottle/fountain/glass, volume, quantity, date and time.
-- Optional cost and an editable caffeine estimate.
+- Optional drink cost and an editable caffeine estimate.
+- Shopping: record bulk or individual purchases by date, product, container, quantity and total price. Prices count towards spending in the month bought; leave the drink cost blank to avoid counting it twice. Shopping does not add to consumption or caffeine totals.
 - Year overview, monthly totals, type/container breakdowns and personal records.
 - Milestone achievements.
-- Edit and delete entries.
-- Export a year's entries as CSV or back up/restore all entries as JSON.
+- Edit and delete drink and shopping entries.
+- Export a year's drink and purchase entries as CSV or back up/restore all entries as JSON. Older drink-only backups still work and preserve existing shopping entries.
 - Offline caching after the first successful visit.
 
 ## Publish with GitHub Pages
