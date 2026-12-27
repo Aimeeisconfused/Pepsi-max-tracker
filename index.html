@@ -29,10 +29,11 @@
     .list{display:flex;flex-direction:column;gap:9px}.drink-row{display:flex;align-items:center;gap:11px;padding:11px 0;border-bottom:1px solid #edf1f6}.drink-row:last-child{border-bottom:0;padding-bottom:0}.drink-icon{width:42px;height:42px;flex:0 0 42px;border-radius:14px;background:#edf4fb;display:grid;place-items:center;font-size:20px}.drink-main{min-width:0;flex:1}.drink-title{font-size:13px;font-weight:850;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.drink-meta{font-size:11px;color:var(--muted);margin-top:4px}.drink-side{text-align:right;white-space:nowrap}.drink-side strong{display:block;font-size:13px}.drink-side span{font-size:10px;color:var(--muted)}.row-actions{display:flex;gap:6px;margin-left:4px}.mini-btn{border:1px solid var(--line);background:#fff;color:#59667d;border-radius:9px;padding:7px 9px;font-size:11px;font-weight:800}.mini-btn.delete{color:#bf2635}
     .empty{padding:25px 14px;text-align:center;color:var(--muted);font-size:13px;background:#f8fafd;border:1px dashed #d9e2ee;border-radius:15px}.empty .emoji{font-size:28px;display:block;margin-bottom:8px}
     .achievement-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.achievement{border:1px solid var(--line);border-radius:14px;padding:11px;background:#fbfcfe}.achievement.unlocked{background:#f0f8ff;border-color:#cfe3f5}.achievement-top{display:flex;gap:8px;align-items:center}.achievement-emoji{font-size:21px}.achievement-name{font-size:12px;font-weight:850}.achievement-desc{font-size:10px;color:var(--muted);margin-top:3px}.achievement-status{font-size:10px;font-weight:800;color:var(--blue);margin-top:7px}
-    .form-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:var(--shadow)}.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.field{display:flex;flex-direction:column;gap:6px;min-width:0}.field.full{grid-column:1/-1}.field label{font-size:12px;font-weight:800;color:#44516a}.field input,.field select,.field textarea{width:100%;border:1px solid #dbe3ed;background:#fbfcfe;color:var(--ink);border-radius:11px;padding:11px 12px;min-height:44px;outline:none}.field textarea{min-height:72px;resize:vertical}.field input:focus,.field select:focus,.field textarea:focus{border-color:#5b9dd1;box-shadow:0 0 0 3px rgba(23,105,170,.1)}.hint{font-size:10px;color:#8994a7;line-height:1.4}.form-actions{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}.edit-note{padding:10px 12px;border-radius:11px;background:#fff7e6;color:#795312;font-size:12px;margin-bottom:13px}
+    .form-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:var(--shadow)}.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.field{display:flex;flex-direction:column;gap:6px;min-width:0}.field.full{grid-column:1/-1}.field label{font-size:12px;font-weight:800;color:#44516a}.field input,.field select,.field textarea{width:100%;min-width:0;max-width:100%;border:1px solid #dbe3ed;background:#fbfcfe;color:var(--ink);border-radius:11px;padding:11px 12px;min-height:44px;outline:none}.field input[type="datetime-local"]{display:block;width:100%;min-width:0;max-width:100%;font-size:14px;padding-left:9px;padding-right:5px}.field textarea{min-height:72px;resize:vertical}.field input:focus,.field select:focus,.field textarea:focus{border-color:#5b9dd1;box-shadow:0 0 0 3px rgba(23,105,170,.1)}.hint{font-size:10px;color:#8994a7;line-height:1.4}.form-actions{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}.edit-note{padding:10px 12px;border-radius:11px;background:#fff7e6;color:#795312;font-size:12px;margin-bottom:13px}
     .filter-row{display:flex;gap:9px;margin-bottom:12px}.filter-row input{flex:1;min-width:0;border:1px solid #dbe3ed;background:#fff;border-radius:11px;padding:10px 12px}.metric-select{border:1px solid #dbe3ed;background:#fff;border-radius:10px;padding:8px 10px;color:var(--ink);font-weight:700;font-size:12px}.breakdown{display:flex;flex-direction:column;gap:12px}.break-row{display:grid;grid-template-columns:minmax(95px,1fr) 2fr auto;gap:9px;align-items:center}.break-name{font-size:12px;font-weight:750;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.break-track{height:9px;background:#edf1f6;border-radius:20px;overflow:hidden}.break-fill{height:100%;background:linear-gradient(90deg,#1769aa,#56a1d7);border-radius:20px}.break-row:nth-child(2n) .break-fill{background:linear-gradient(90deg,#d9273a,#f27c86)}.break-value{font-size:11px;color:var(--muted);font-weight:800;text-align:right;white-space:nowrap}
     .privacy{font-size:11px;color:#8792a4;text-align:center;margin:22px 10px 0;line-height:1.5}.notice{background:#eef5fc;border:1px solid #d8e7f5;border-radius:13px;padding:11px 13px;color:#355575;font-size:11px;line-height:1.5;margin-top:12px}.danger-zone{margin-top:15px;border-top:1px solid var(--line);padding-top:14px}.hidden{display:none!important}
     @media(min-width:700px){.app{padding:26px 24px 42px}.hero{padding:25px 26px 20px}.stats-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.achievement-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.overview-columns{display:grid;grid-template-columns:1.2fr .8fr;gap:13px}.overview-columns .panel{margin-top:13px}.form-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.field.full{grid-column:span 3}}
+    @media(max-width:699px){#view-log .form-grid>.field:first-child{grid-column:1/-1}}
     @media(max-width:420px){.app{padding-left:12px;padding-right:12px}.hero{border-radius:21px}.stat{padding:13px}.stat .value{font-size:22px}.panel{padding:14px}.tab{padding:10px 12px}.row-actions{flex-direction:column}.filter-row{flex-direction:column}}
   </style>
 </head>
@@ -45,7 +46,6 @@
   <nav class="tabs" aria-label="Main navigation">
     <button class="tab active" data-tab="overview">Overview</button><button class="tab" data-tab="log">＋ Log drink</button><button class="tab" data-tab="history">History</button><button class="tab" data-tab="stats">Statistics</button>
   </nav>
-
   <main>
     <section class="view active" id="view-overview">
       <div class="section-head"><div><h2>Your Pepsi year</h2><p id="overviewSubtitle">Your running total at a glance.</p></div><button class="btn" data-go="log">＋ Add drink</button></div>
@@ -57,7 +57,6 @@
       <div class="panel"><div class="panel-head"><h3>Achievements</h3><span class="small muted">Little milestones</span></div><div class="achievement-grid" id="achievementGrid"></div></div>
       <div class="panel"><div class="panel-head"><h3>Take your data with you</h3><span class="small muted">Backups & exports</span></div><div class="actions"><button class="btn secondary" id="exportCsvBtn">Export this year as CSV</button><button class="btn secondary" id="exportJsonBtn">Back up all data</button><button class="btn secondary" id="importBtn">Restore backup</button><input type="file" id="importFile" accept="application/json,.json" class="hidden"></div><div class="notice">Your entries are stored in this browser on this device. Use the JSON backup if you change phones or browsers.</div></div>
     </section>
-
     <section class="view" id="view-log">
       <div class="section-head"><div><h2 id="formTitle">Log a drink</h2><p>Record what you had. You can edit it later.</p></div></div>
       <div class="form-card">
@@ -78,13 +77,11 @@
       </div>
       <div class="notice">Caffeine totals are estimates based on the amount you enter per 330 ml. Actual caffeine varies by product and market.</div>
     </section>
-
     <section class="view" id="view-history">
       <div class="section-head"><div><h2>Drink history</h2><p>Everything you’ve logged for the selected year.</p></div><button class="btn" data-go="log">＋ Add drink</button></div>
       <div class="filter-row"><input id="historySearch" type="search" placeholder="Search drinks, containers or notes…" aria-label="Search drink history"></div>
       <div class="panel"><div class="panel-head"><h3 id="historyCount">Your entries</h3><span class="small muted">Newest first</span></div><div class="list" id="historyList"></div></div>
     </section>
-
     <section class="view" id="view-stats">
       <div class="section-head"><div><h2>Your stats</h2><p>Compare months and see what makes up your year.</p></div></div>
       <div class="stats-grid" id="statsSummary"></div>
@@ -110,174 +107,38 @@
   let drinks = loadDrinks();
   let selectedYear = new Date().getFullYear();
   let editingId = null;
-
-  function loadDrinks(){
-    try { const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{"drinks":[]}'); return Array.isArray(saved.drinks) ? saved.drinks : []; }
-    catch(e){ return []; }
-  }
-  function saveDrinks(){
-    try { localStorage.setItem(STORAGE_KEY, JSON.stringify({version:1,drinks})); }
-    catch(e){ alert('Your browser could not save this entry. Check available storage space or export a backup.'); }
-  }
-  function localDateTimeValue(date = new Date()){
-    const local = new Date(date.getTime() - date.getTimezoneOffset()*60000);
-    return local.toISOString().slice(0,16);
-  }
+  function loadDrinks(){try { const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{"drinks":[]}'); return Array.isArray(saved.drinks) ? saved.drinks : []; }catch(e){ return []; }}
+  function saveDrinks(){try { localStorage.setItem(STORAGE_KEY, JSON.stringify({version:1,drinks})); }catch(e){ alert('Your browser could not save this entry. Check available storage space or export a backup.'); }}
+  function localDateTimeValue(date = new Date()){const local = new Date(date.getTime() - date.getTimezoneOffset()*60000);return local.toISOString().slice(0,16);}
   function esc(value){ return String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
   function money(value){ return new Intl.NumberFormat('en-GB',{style:'currency',currency:'GBP'}).format(value || 0); }
   function number(value, digits=0){ return new Intl.NumberFormat('en-GB',{maximumFractionDigits:digits,minimumFractionDigits:digits}).format(value || 0); }
-  function drinkYear(d){ return new Date(d.date).getFullYear(); }
+  function drinkYear(d) { return new Date(d.date).getFullYear(); }
   function yearDrinks(){ return drinks.filter(d => drinkYear(d) === selectedYear).sort((a,b) => new Date(b.date)-new Date(a.date)); }
-  function statsFor(items){
-    return items.reduce((s,d) => {
-      const qty = Math.max(1,Number(d.quantity)||1), ml = Math.max(0,Number(d.volumeMl)||0), caffeine = Math.max(0,Number(d.caffeinePer330)||0);
-      s.drinks += qty; s.volume += ml*qty; s.spend += Math.max(0,Number(d.price)||0); s.caffeine += caffeine*(ml/330)*qty;
-      return s;
-    },{drinks:0,volume:0,spend:0,caffeine:0});
-  }
-  function monthlyStats(items){
-    const months = Array.from({length:12},()=>({drinks:0,volume:0,spend:0,caffeine:0}));
-    items.forEach(d=>{const m=new Date(d.date).getMonth();const x=statsFor([d]);months[m].drinks+=x.drinks;months[m].volume+=x.volume;months[m].spend+=x.spend;months[m].caffeine+=x.caffeine;});
-    return months;
-  }
-  function statCard(icon,value,label,sub=''){
-    return `<div class="stat"><div class="icon">${icon}</div><div class="value">${value}</div><div class="label">${label}</div>${sub?`<div class="sub">${sub}</div>`:''}</div>`;
-  }
-  function renderYearOptions(){
-    const years = new Set([new Date().getFullYear(),...drinks.map(drinkYear)]);
-    const sorted = [...years].sort((a,b)=>b-a);
-    if(!years.has(selectedYear)) sorted.push(selectedYear);
-    $('yearSelect').innerHTML = sorted.map(y=>`<option value="${y}">${y}</option>`).join('');
-    $('yearSelect').value = String(selectedYear);
-  }
-  function renderChart(el, months, metric='drinks'){
-    const vals = months.map(m=>m[metric]); const max = Math.max(...vals,1);
-    el.innerHTML = months.map((m,i)=>{
-      const v=m[metric], h=v===0?2:Math.max(5,(v/max)*100);
-      let shown = metric==='spend'?money(v):metric==='volume'?`${number(v/1000,1)}L`:metric==='caffeine'?`${number(v/1000,1)}g`:number(v);
-      return `<div class="bar-col"><div class="bar-value" title="${esc(shown)}">${v===0?'':(metric==='spend'?`£${number(v,0)}`:metric==='volume'?number(v/1000,1):metric==='caffeine'?number(v/1000,1):number(v))}</div><div class="bar-track"><div class="bar" style="height:${h}%"></div></div><div class="bar-month">${monthNames[i]}</div></div>`;
-    }).join('');
-  }
-  function drinkRow(d,actions=false){
-    const date = new Date(d.date); const qty=Math.max(1,Number(d.quantity)||1); const vol=Number(d.volumeMl)||0;
-    return `<div class="drink-row"><div class="drink-icon">🥤</div><div class="drink-main"><div class="drink-title">${esc(d.product)} <span class="muted" style="font-weight:600">· ${esc(d.format)}</span></div><div class="drink-meta">${date.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})} · ${date.toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'})} · ${qty} × ${number(vol)} ml${d.notes?` · ${esc(d.notes)}`:''}</div></div><div class="drink-side"><strong>${money(Number(d.price)||0)}</strong><span>entry total</span></div>${actions?`<div class="row-actions"><button class="mini-btn" data-edit="${esc(d.id)}">Edit</button><button class="mini-btn delete" data-delete="${esc(d.id)}">Delete</button></div>`:''}</div>`;
-  }
-  function achievementData(total){
-    return [
-      {n:'First sip',e:'✨',d:'Log your very first drink.',t:1},
-      {n:'The 10 club',e:'🥤',d:'Reach 10 drinks.',t:10},
-      {n:'Fizzy regular',e:'💙',d:'Reach 25 drinks.',t:25},
-      {n:'Half-century',e:'🎉',d:'Reach 50 drinks.',t:50},
-      {n:'Centurion',e:'🏆',d:'Reach 100 drinks.',t:100},
-      {n:'Dedicated sipper',e:'🚀',d:'Reach 250 drinks.',t:250},
-      {n:'Legendary fizz',e:'👑',d:'Reach 500 drinks.',t:500},
-      {n:'One thousand!',e:'🌟',d:'Reach 1,000 drinks.',t:1000}
-    ];
-  }
-  function renderAchievements(total){
-    $('achievementGrid').innerHTML = achievementData(total).map(a=>`<div class="achievement ${total>=a.t?'unlocked':''}"><div class="achievement-top"><span class="achievement-emoji">${a.e}</span><span class="achievement-name">${a.n}</span></div><div class="achievement-desc">${a.d}</div><div class="achievement-status">${total>=a.t?'✓ Unlocked':`${number(total)} / ${number(a.t)} drinks`}</div></div>`).join('');
-  }
-  function renderOverview(){
-    const items=yearDrinks(), s=statsFor(items), months=monthlyStats(items);
-    $('overviewSubtitle').textContent = `${selectedYear} · ${number(s.drinks)} servings logged`;
-    $('overviewStats').innerHTML = [
-      statCard('🥤',number(s.drinks),'Total drinks',`${items.length} log ${items.length===1?'entry':'entries'}`),
-      statCard('🫗',`${number(s.volume/1000,1)} L`,'Total volume','Across all servings'),
-      statCard('💷',money(s.spend),'Total spend','Based on costs you entered'),
-      statCard('⚡',`${number(s.caffeine/1000,2)} g`,'Caffeine estimate',`${number(s.caffeine)} mg total`)
-    ].join('');
-    renderChart($('overviewChart'),months,'drinks');
-    $('recentList').innerHTML = items.length ? items.slice(0,5).map(d=>drinkRow(d)).join('') : `<div class="empty"><span class="emoji">🥤</span>No drinks logged for ${selectedYear} yet.<br>Tap “Add drink” to start your year.</div>`;
-    renderAchievements(s.drinks);
-  }
-  function renderHistory(){
-    const query=$('historySearch').value.trim().toLowerCase();
-    const items=yearDrinks().filter(d=>!query||[d.product,d.format,d.notes].some(x=>String(x||'').toLowerCase().includes(query)));
-    $('historyCount').textContent=`${items.length} ${items.length===1?'entry':'entries'}`;
-    $('historyList').innerHTML=items.length?items.map(d=>drinkRow(d,true)).join(''):`<div class="empty"><span class="emoji">🗓️</span>${query?'No matching entries.':'Nothing logged for this year yet.'}</div>`;
-  }
-  function breakdown(el, map, total){
-    const entries=Object.entries(map).sort((a,b)=>b[1]-a[1]);
-    if(!entries.length){el.innerHTML='<div class="empty">No data yet.</div>';return;}
-    const max=Math.max(...entries.map(x=>x[1]),1);
-    el.innerHTML=entries.map(([name,val])=>`<div class="break-row"><div class="break-name">${esc(name)}</div><div class="break-track"><div class="break-fill" style="width:${Math.max(2,val/max*100)}%"></div></div><div class="break-value">${number(val)} · ${total?number(val/total*100):0}%</div></div>`).join('');
-  }
-  function renderStats(){
-    const items=yearDrinks(), s=statsFor(items), months=monthlyStats(items), metric=$('chartMetric').value;
-    $('statsSummary').innerHTML=[
-      statCard('🥤',number(s.drinks),'Servings'),statCard('🫗',`${number(s.volume/1000,1)} L`,'Volume'),statCard('💷',money(s.spend),'Spend'),statCard('⚡',`${number(s.caffeine/1000,2)} g`,'Caffeine estimate')
-    ].join('');
-    renderChart($('statsChart'),months,metric);
-    const metricNames={drinks:'servings',volume:'millilitres',spend:'pounds',caffeine:'milligrams'};
-    $('chartCaption').textContent=`Monthly totals shown as ${metricNames[metric]}. Each bar represents ${monthNames[0]} to ${monthNames[11]} ${selectedYear}.`;
-    const types={},formats={};items.forEach(d=>{const q=Number(d.quantity)||1;types[d.product]=(types[d.product]||0)+q;formats[d.format]=(formats[d.format]||0)+q;});
-    breakdown($('typeBreakdown'),types,s.drinks);breakdown($('formatBreakdown'),formats,s.drinks);
-    const daily={};items.forEach(d=>{const day=String(d.date).slice(0,10);daily[day]=(daily[day]||0)+(Number(d.quantity)||1);});
-    const bestDay=Object.entries(daily).sort((a,b)=>b[1]-a[1])[0];
-    const bestMonth=months.map((m,i)=>({name:monthNames[i],count:m.drinks})).sort((a,b)=>b.count-a.count)[0];
-    const topType=Object.entries(types).sort((a,b)=>b[1]-a[1])[0];
-    const records=[];
-    records.push(`<div class="drink-row"><div class="drink-icon">📅</div><div class="drink-main"><div class="drink-title">Biggest day</div><div class="drink-meta">${bestDay?new Date(bestDay[0]+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'long'}):'No entries yet'}</div></div><div class="drink-side"><strong>${bestDay?number(bestDay[1]):'—'}</strong><span>drinks</span></div></div>`);
-    records.push(`<div class="drink-row"><div class="drink-icon">📈</div><div class="drink-main"><div class="drink-title">Busiest month</div><div class="drink-meta">${bestMonth&&bestMonth.count?bestMonth.name:'No entries yet'}</div></div><div class="drink-side"><strong>${bestMonth&&bestMonth.count?number(bestMonth.count):'—'}</strong><span>drinks</span></div></div>`);
-    records.push(`<div class="drink-row"><div class="drink-icon">⭐</div><div class="drink-main"><div class="drink-title">Most logged type</div><div class="drink-meta">${topType?esc(topType[0]):'No entries yet'}</div></div><div class="drink-side"><strong>${topType?number(topType[1]):'—'}</strong><span>drinks</span></div></div>`);
-    $('recordsList').innerHTML=records.join('');
-  }
+  function statsFor(items){return items.reduce((s,d) => {const qty=Math.max(1,Number(d.quantity)||1),ml=Math.max(0,Number(d.volumeMl)||0),caffeine=Math.max(0,Number(d.caffeinePer330)||0);s.drinks+=qty;s.volume+=ml*qty;s.spend+=Math.max(0,Number(d.price)||0);s.caffeine+=caffeine*(ml/330)*qty;return s;},{drinks:0,volume:0,spend:0,caffeine:0});}
+  function monthlyStats(items){const months=Array.from({length:12},()=>({drinks:0,volume:0,spend:0,caffeine:0}));items.forEach(d=>{const m=new Date(d.date).getMonth(),x=statsFor([d]);months[m].drinks+=x.drinks;months[m].volume+=x.volume;months[m].spend+=x.spend;months[m].caffeine+=x.caffeine;});return months;}
+  function statCard(icon,value,label,sub=''){return `<div class="stat"><div class="icon">${icon}</div><div class="value">${value}</div><div class="label">${label}</div>${sub?`<div class="sub">${sub}</div>`:''}</div>`;}
+  function renderYearOptions(){const years=new Set([new Date().getFullYear(),...drinks.map(drinkYear)]),sorted=[...years].sort((a,b)=>b-a);if(!years.has(selectedYear))sorted.push(selectedYear);$('yearSelect').innerHTML=sorted.map(y=>`<option value="${y}">${y}</option>`).join('');$('yearSelect').value=String(selectedYear);}
+  function renderChart(el,months,metric='drinks'){const vals=months.map(m=>m[metric]),max=Math.max(...vals,1);el.innerHTML=months.map((m,i)=>{const v=m[metric],h=v===0?2:Math.max(5,(v/max)*100),shown=metric==='spend'?money(v):metric==='volume'?`${number(v/1000,1)}L`:metric==='caffeine'?`${number(v/1000,1)}g`:number(v);return `<div class="bar-col"><div class="bar-value" title="${esc(shown)}">${v===0?'':(metric==='spend'?`£${number(v,0)}`:metric==='volume'?number(v/1000,1):metric==='caffeine'?number(v/1000,1):number(v))}</div><div class="bar-track"><div class="bar" style="height:${h}%"></div></div><div class="bar-month">${monthNames[i]}</div></div>`;}).join('');}
+  function drinkRow(d,actions=false){const date=new Date(d.date),qty=Math.max(1,Number(d.quantity)||1),vol=Number(d.volumeMl)||0;return `<div class="drink-row"><div class="drink-icon">🥤</div><div class="drink-main"><div class="drink-title">${esc(d.product)} <span class="muted" style="font-weight:600">· ${esc(d.format)}</span></div><div class="drink-meta">${date.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})} · ${date.toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'})} · ${qty} × ${number(vol)} ml${d.notes?` · ${esc(d.notes)}`:''}</div></div><div class="drink-side"><strong>${money(Number(d.price)||0)}</strong><span>entry total</span></div>${actions?`<div class="row-actions"><button class="mini-btn" data-edit="${esc(d.id)}">Edit</button><button class="mini-btn delete" data-delete="${esc(d.id)}">Delete</button></div>`:''}</div>`;}
+  function achievementData(total){return [{n:'First sip',e:'✨',d:'Log your very first drink.',t:1},{n:'The 10 club',e:'🥤',d:'Reach 10 drinks.',t:10},{n:'Fizzy regular',e:'💙',d:'Reach 25 drinks.',t:25},{n:'Half-century',e:'🎉',d:'Reach 50 drinks.',t:50},{n:'Centurion',e:'🏆',d:'Reach 100 drinks.',t:100},{n:'Dedicated sipper',e:'🚀',d:'Reach 250 drinks.',t:250},{n:'Legendary fizz',e:'👑',d:'Reach 500 drinks.',t:500},{n:'One thousand!',e:'🌟',d:'Reach 1,000 drinks.',t:1000}];}
+  function renderAchievements(total){$('achievementGrid').innerHTML=achievementData(total).map(a=>`<div class="achievement ${total>=a.t?'unlocked':''}"><div class="achievement-top"><span class="achievement-emoji">${a.e}</span><span class="achievement-name">${a.n}</span></div><div class="achievement-desc">${a.d}</div><div class="achievement-status">${total>=a.t?'✓ Unlocked':`${number(total)} / ${number(a.t)} drinks`}</div></div>`).join('');}
+  function renderOverview(){const items=yearDrinks(),s=statsFor(items),months=monthlyStats(items);$('overviewSubtitle').textContent=`${selectedYear} · ${number(s.drinks)} servings logged`;$('overviewStats').innerHTML=[statCard('🥤',number(s.drinks),'Total drinks',`${items.length} log ${items.length===1?'entry':'entries'}`),statCard('🫗',`${number(s.volume/1000,1)} L`,'Total volume','Across all servings'),statCard('💷',money(s.spend),'Total spend','Based on costs you entered'),statCard('⚡',`${number(s.caffeine/1000,2)} g`,'Caffeine estimate',`${number(s.caffeine)} mg total`)].join('');renderChart($('overviewChart'),months,'drinks');$('recentList').innerHTML=items.length?items.slice(0,5).map(d=>drinkRow(d)).join(''):`<div class="empty"><span class="emoji">🥤</span>No drinks logged for ${selectedYear} yet.<br>Tap “Add drink” to start your year.</div>`;renderAchievements(s.drinks);}
+  function renderHistory(){const query=$('historySearch').value.trim().toLowerCase(),items=yearDrinks().filter(d=>!query||[d.product,d.format,d.notes].some(x=>String(x||'').toLowerCase().includes(query)));$('historyCount').textContent=`${items.length} ${items.length===1?'entry':'entries'}`;$('historyList').innerHTML=items.length?items.map(d=>drinkRow(d,true)).join(''):`<div class="empty"><span class="emoji">🗓️</span>${query?'No matching entries.':'Nothing logged for this year yet.'}</div>`;}
+  function breakdown(el,map,total){const entries=Object.entries(map).sort((a,b)=>b[1]-a[1]);if(!entries.length){el.innerHTML='<div class="empty">No data yet.</div>';return;}const max=Math.max(...entries.map(x=>x[1]),1);el.innerHTML=entries.map(([name,val])=>`<div class="break-row"><div class="break-name">${esc(name)}</div><div class="break-track"><div class="break-fill" style="width:${Math.max(2,val/max*100)}%"></div></div><div class="break-value">${number(val)} · ${total?number(val/total*100):0}%</div></div>`).join('');}
+  function renderStats(){const items=yearDrinks(),s=statsFor(items),months=monthlyStats(items),metric=$('chartMetric').value;$('statsSummary').innerHTML=[statCard('🥤',number(s.drinks),'Servings'),statCard('🫗',`${number(s.volume/1000,1)} L`,'Volume'),statCard('💷',money(s.spend),'Spend'),statCard('⚡',`${number(s.caffeine/1000,2)} g`,'Caffeine estimate')].join('');renderChart($('statsChart'),months,metric);const metricNames={drinks:'servings',volume:'millilitres',spend:'pounds',caffeine:'milligrams'};$('chartCaption').textContent=`Monthly totals shown as ${metricNames[metric]}. Each bar represents ${monthNames[0]} to ${monthNames[11]} ${selectedYear}.`;const types={},formats={};items.forEach(d=>{const q=Number(d.quantity)||1;types[d.product]=(types[d.product]||0)+q;formats[d.format]=(formats[d.format]||0)+q;});breakdown($('typeBreakdown'),types,s.drinks);breakdown($('formatBreakdown'),formats,s.drinks);const daily={};items.forEach(d=>{const day=String(d.date).slice(0,10);daily[day]=(daily[day]||0)+(Number(d.quantity)||1);});const bestDay=Object.entries(daily).sort((a,b)=>b[1]-a[1])[0],bestMonth=months.map((m,i)=>({name:monthNames[i],count:m.drinks})).sort((a,b)=>b.count-a.count)[0],topType=Object.entries(types).sort((a,b)=>b[1]-a[1])[0],records=[];records.push(`<div class="drink-row"><div class="drink-icon">📅</div><div class="drink-main"><div class="drink-title">Biggest day</div><div class="drink-meta">${bestDay?new Date(bestDay[0]+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'long'}):'No entries yet'}</div></div><div class="drink-side"><strong>${bestDay?number(bestDay[1]):'—'}</strong><span>drinks</span></div></div>`);records.push(`<div class="drink-row"><div class="drink-icon">📈</div><div class="drink-main"><div class="drink-title">Busiest month</div><div class="drink-meta">${bestMonth&&bestMonth.count?bestMonth.name:'No entries yet'}</div></div><div class="drink-side"><strong>${bestMonth&&bestMonth.count?number(bestMonth.count):'—'}</strong><span>drinks</span></div></div>`);records.push(`<div class="drink-row"><div class="drink-icon">⭐</div><div class="drink-main"><div class="drink-title">Most logged type</div><div class="drink-meta">${topType?esc(topType[0]):'No entries yet'}</div></div><div class="drink-side"><strong>${topType?number(topType[1]):'—'}</strong><span>drinks</span></div></div>`);$('recordsList').innerHTML=records.join('');}
   function render(){renderYearOptions();renderOverview();renderHistory();renderStats();}
-  function go(tab){
-    document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.tab===tab));
-    document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v.id===`view-${tab}`));
-    if(tab==='history')renderHistory();if(tab==='stats')renderStats();window.scrollTo({top:0,behavior:'smooth'});
-  }
-  function resetForm(){
-    editingId=null;$('drinkForm').reset();$('drinkDate').value=localDateTimeValue();$('volume').value=330;$('quantity').value=1;$('price').value='0.00';$('caffeine').value=caffeineDefaults[$('product').value]??42;
-    $('formTitle').textContent='Log a drink';$('saveDrinkBtn').textContent='Save drink';$('cancelEditBtn').classList.add('hidden');$('editNote').classList.add('hidden');
-  }
-  function editDrink(id){
-    const d=drinks.find(x=>x.id===id);if(!d)return;editingId=id;
-    $('drinkDate').value=d.date;$('product').value=d.product;$('format').value=d.format;$('volume').value=d.volumeMl;$('quantity').value=d.quantity;$('price').value=Number(d.price||0).toFixed(2);$('caffeine').value=d.caffeinePer330;$('notes').value=d.notes||'';
-    $('formTitle').textContent='Edit drink';$('saveDrinkBtn').textContent='Save changes';$('cancelEditBtn').classList.remove('hidden');$('editNote').classList.remove('hidden');go('log');
-  }
-  function exportCsv(){
-    const items=yearDrinks();const headers=['date_time','pepsi_type','container_or_serving','volume_ml_each','quantity','total_cost_gbp','caffeine_per_330ml_mg','estimated_total_caffeine_mg','notes'];
-    const rows=items.map(d=>[d.date,d.product,d.format,d.volumeMl,d.quantity,d.price,(Number(d.caffeinePer330)||0),((Number(d.caffeinePer330)||0)*(Number(d.volumeMl)||0)/330*(Number(d.quantity)||1)).toFixed(1),d.notes||'']);
-    const csv=[headers,...rows].map(row=>row.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(',')).join('\r\n');
-    download(`pepsi-max-${selectedYear}.csv`,'text/csv;charset=utf-8', '\ufeff'+csv);
-  }
-  function exportJson(){
-    const payload={app:'Pepsi Max Tracker',version:1,exportedAt:new Date().toISOString(),drinks};
-    download('pepsi-max-tracker-backup.json','application/json',JSON.stringify(payload,null,2));
-  }
-  function download(name,type,content){
-    const blob=new Blob([content],{type});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
-  }
-  $('drinkForm').addEventListener('submit',e=>{
-    e.preventDefault();const date=$('drinkDate').value;if(!date){alert('Please choose a date and time.');return;}
-    const entry={id:editingId||((crypto&&crypto.randomUUID)?crypto.randomUUID():String(Date.now())+Math.random().toString(16).slice(2)),date,product:$('product').value,format:$('format').value,volumeMl:Number($('volume').value)||330,quantity:Number($('quantity').value)||1,price:Number($('price').value)||0,caffeinePer330:Number($('caffeine').value)||0,notes:$('notes').value.trim()};
-    if(editingId){drinks=drinks.map(d=>d.id===editingId?entry:d);}else{drinks.push(entry);}saveDrinks();selectedYear=new Date(date).getFullYear();resetForm();render();go('overview');
-  });
-  $('product').addEventListener('change',()=>{$('caffeine').value=caffeineDefaults[$('product').value]??42;});
-  $('format').addEventListener('change',()=>{$('volume').value=volumeDefaults[$('format').value]??330;});
-  $('cancelEditBtn').addEventListener('click',()=>{resetForm();go('history');});
-  $('yearSelect').addEventListener('change',e=>{selectedYear=Number(e.target.value);render();});
-  $('historySearch').addEventListener('input',renderHistory);
-  $('chartMetric').addEventListener('change',renderStats);
-  document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()=>go(b.dataset.tab)));
-  document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>go(b.dataset.go)));
-  document.addEventListener('click',e=>{
-    const edit=e.target.closest('[data-edit]');if(edit){editDrink(edit.dataset.edit);return;}
-    const del=e.target.closest('[data-delete]');if(del){const d=drinks.find(x=>x.id===del.dataset.delete);if(d&&confirm(`Delete this ${d.product} entry?`)){drinks=drinks.filter(x=>x.id!==d.id);saveDrinks();render();}}
-  });
-  ['exportCsvBtn','exportCsvBtn2'].forEach(id=>$(id).addEventListener('click',exportCsv));
-  ['exportJsonBtn','exportJsonBtn2'].forEach(id=>$(id).addEventListener('click',exportJson));
-  $('importBtn').addEventListener('click',()=>$('importFile').click());
-  $('importFile').addEventListener('change',async e=>{
-    const file=e.target.files[0];if(!file)return;
-    try{const data=JSON.parse(await file.text());if(!data||!Array.isArray(data.drinks))throw new Error('That file does not look like a Pepsi Tracker backup.');if(!confirm(`Restore ${data.drinks.length} entries? This replaces the data currently saved in this browser.`))return;drinks=data.drinks.filter(d=>d&&d.date&&d.product).map(d=>({...d,id:String(d.id||Date.now()+Math.random()),volumeMl:Number(d.volumeMl)||330,quantity:Number(d.quantity)||1,price:Number(d.price)||0,caffeinePer330:Number(d.caffeinePer330)||0,format:d.format||'Other',notes:d.notes||''}));saveDrinks();selectedYear=new Date().getFullYear();render();alert('Backup restored.');}
-    catch(err){alert(err.message||'Could not read that backup file.');}finally{e.target.value='';}
-  });
-  $('drinkDate').value=localDateTimeValue();
-  render();
-  if('serviceWorker' in navigator && location.protocol.startsWith('http')){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));}
+  function go(tab){document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.tab===tab));document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v.id===`view-${tab}`));if(tab==='history')renderHistory();if(tab==='stats')renderStats();window.scrollTo({top:0,behavior:'smooth'});}
+  function resetForm(){editingId=null;$('drinkForm').reset();$('drinkDate').value=localDateTimeValue();$('volume').value=330;$('quantity').value=1;$('price').value='0.00';$('caffeine').value=caffeineDefaults[$('product').value]??42;$('formTitle').textContent='Log a drink';$('saveDrinkBtn').textContent='Save drink';$('cancelEditBtn').classList.add('hidden');$('editNote').classList.add('hidden');}
+  function editDrink(id){const d=drinks.find(x=>x.id===id);if(!d)return;editingId=id;$('drinkDate').value=d.date;$('product').value=d.product;$('format').value=d.format;$('volume').value=d.volumeMl;$('quantity').value=d.quantity;$('price').value=Number(d.price||0).toFixed(2);$('caffeine').value=d.caffeinePer330;$('notes').value=d.notes||'';$('formTitle').textContent='Edit drink';$('saveDrinkBtn').textContent='Save changes';$('cancelEditBtn').classList.remove('hidden');$('editNote').classList.remove('hidden');go('log');}
+  function exportCsv(){const items=yearDrinks(),headers=['date_time','pepsi_type','container_or_serving','volume_ml_each','quantity','total_cost_gbp','caffeine_per_330ml_mg','estimated_total_caffeine_mg','notes'],rows=items.map(d=>[d.date,d.product,d.format,d.volumeMl,d.quantity,d.price,(Number(d.caffeinePer330)||0),((Number(d.caffeinePer330)||0)*(Number(d.volumeMl)||0)/330*(Number(d.quantity)||1)).toFixed(1),d.notes||'']),csv=[headers,...rows].map(row=>row.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(',')).join('\r\n');download(`pepsi-max-${selectedYear}.csv`,'text/csv;charset=utf-8','\ufeff'+csv);}
+  function exportJson(){const payload={app:'Pepsi Max Tracker',version:1,exportedAt:new Date().toISOString(),drinks};download('pepsi-max-tracker-backup.json','application/json',JSON.stringify(payload,null,2));}
+  function download(name,type,content){const blob=new Blob([content],{type}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);}
+  $('drinkForm').addEventListener('submit',e=>{e.preventDefault();const date=$('drinkDate').value;if(!date){alert('Please choose a date and time.');return;}const entry={id:editingId||((crypto&&crypto.randomUUID)?crypto.randomUUID():String(Date.now())+Math.random().toString(16).slice(2)),date,product:$('product').value,format:$('format').value,volumeMl:Number($('volume').value)||330,quantity:Number($('quantity').value)||1,price:Number($('price').value)||0,caffeinePer330:Number($('caffeine').value)||0,notes:$('notes').value.trim()};if(editingId){drinks=drinks.map(d=>d.id===editingId?entry:d);}else{drinks.push(entry);}saveDrinks();selectedYear=new Date(date).getFullYear();resetForm();render();go('overview');});
+  $('product').addEventListener('change',()=>{$('caffeine').value=caffeineDefaults[$('product').value]??42;});$('format').addEventListener('change',()=>{$('volume').value=volumeDefaults[$('format').value]??330;});$('cancelEditBtn').addEventListener('click',()=>{resetForm();go('history');});$('yearSelect').addEventListener('change',e=>{selectedYear=Number(e.target.value);render();});$('historySearch').addEventListener('input',renderHistory);$('chartMetric').addEventListener('change',renderStats);document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()=>go(b.dataset.tab)));document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>go(b.dataset.go)));
+  document.addEventListener('click',e=>{const edit=e.target.closest('[data-edit]');if(edit){editDrink(edit.dataset.edit);return;}const del=e.target.closest('[data-delete]');if(del){const d=drinks.find(x=>x.id===del.dataset.delete);if(d&&confirm(`Delete this ${d.product} entry?`)){drinks=drinks.filter(x=>x.id!==d.id);saveDrinks();render();}}});
+  ['exportCsvBtn','exportCsvBtn2'].forEach(id=>$(id).addEventListener('click',exportCsv));['exportJsonBtn','exportJsonBtn2'].forEach(id=>$(id).addEventListener('click',exportJson));$('importBtn').addEventListener('click',()=>$('importFile').click());$('importFile').addEventListener('change',async e=>{const file=e.target.files[0];if(!file)return;try{const data=JSON.parse(await file.text());if(!data||!Array.isArray(data.drinks))throw new Error('That file does not look like a Pepsi Tracker backup.');if(!confirm(`Restore ${data.drinks.length} entries? This replaces the data currently saved in this browser.`))return;drinks=data.drinks.filter(d=>d&&d.date&&d.product).map(d=>({...d,id:String(d.id||Date.now()+Math.random()),volumeMl:Number(d.volumeMl)||330,quantity:Number(d.quantity)||1,price:Number(d.price)||0,caffeinePer330:Number(d.caffeinePer330)||0,format:d.format||'Other',notes:d.notes||''}));saveDrinks();selectedYear=new Date().getFullYear();render();alert('Backup restored.');}catch(err){alert(err.message||'Could not read that backup file.');}finally{e.target.value='';}});
+  $('drinkDate').value=localDateTimeValue();render();if('serviceWorker' in navigator&&location.protocol.startsWith('http')){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));}
 })();
 </script>
 </body>
